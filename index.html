@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Vertical Jumper (Start + Countdown + MidStart)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <div class="game-shell">
+      <canvas id="game" width="900" height="600"></canvas>
+
+      <!-- HUD -->
+      <div class="hud">
+        <div class="stat"><strong>Score:</strong> <span id="scoreEl">0</span></div>
+        <div class="stat"><strong>Speed:</strong> <span id="speedEl">1.0x</span></div>
+        <div class="stat keys">← → to move • Space to jump</div>
+      </div>
+
+      <!-- Start overlay -->
+      <div id="startOverlay" class="overlay">
+        <div class="card">
+          <h1>Vertical Jumper</h1>
+          <p>Land on platforms to score. Don’t touch the bottom.</p>
+          <button id="startBtn" class="btn">Start</button>
+        </div>
+      </div>
+
+      <!-- Countdown overlay -->
+      <div id="countOverlay" class="overlay hidden">
+        <div id="countNum" class="count">3</div>
+      </div>
+
+      <!-- Game over overlay -->
+      <div id="overlay" class="overlay hidden">
+        <div class="card">
+          <h1>Game Over</h1>
+          <p id="finalScore">Score: 0</p>
+          <button id="restartBtn" class="btn">Restart (R)</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>
